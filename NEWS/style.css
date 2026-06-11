@@ -1,0 +1,133 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar{
+    background: #e14a4a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+/* MAIN LAYOUT */
+
+.container{
+    width: 95%;
+    margin: 30px auto;
+    display: flex;
+    gap: 35px;
+}
+
+/* ARTICLE SECTION */
+
+.main-content{
+    width: 72%;
+}
+
+.main-content h1{
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.main-content h3{
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.date{
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.updated{
+    color: red;
+    font-weight: bold;
+}
+
+.main-image{
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+
+.contentt{
+    font-size: 17px;
+    line-height: 2;
+    text-align: justify;
+    font-family: "Inter", sans-serif;
+}
+
+/* SIDEBAR */
+
+.rightside{
+    width: 28%;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.heading span{
+    flex: 1;
+    height: 2px;
+    background: #d3d3d3;
+}
+
+.heading h3{
+    color: #b00020;
+    font-size: 40px;
+}
+
+.popular-news{
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.popular-news img{
+    width: 120px;
+    height: 85px;
+    object-fit: cover;
+    justify-content: center;
+}
+
+.popular-news p{
+    font-size: 17px;
+    line-height: 1.4;
+}
